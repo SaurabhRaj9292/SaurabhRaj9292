@@ -4,10 +4,10 @@
 
 <br />
 
-![Legendary Coder](https://img.shields.io/badge/LEGENDARY-CODER-FF2D55?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![Hacking](https://img.shields.io/badge/HACKING-00E5A0?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Coding](https://img.shields.io/badge/CODING-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-F0B429?style=for-the-badge&logo=shield&logoColor=black)
+![Legendary Coder](https://img.shields.io/badge/LEGENDARY%20CODER-FF2D55?style=for-the-badge)
+![Hacking](https://img.shields.io/badge/HACKING-00E5A0?style=for-the-badge)
+![Coding](https://img.shields.io/badge/CODING-7C3AED?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-F0B429?style=for-the-badge)
 ![Gold Medalist](https://img.shields.io/badge/GOLD%20MEDALIST-5x-FFD700?style=for-the-badge)
 ![Defence Qualified](https://img.shields.io/badge/IAF%20%2B%20NAVY-QUALIFIED-00E5A0?style=for-the-badge)
 
@@ -32,9 +32,11 @@
 
 <div align="center">
 
-<h3><code>saurabh@SaurabhRaj9292:~$ ./metrics.sh --live</code></h3>
+<img src="assets/metrics.svg" width="100%" alt="hacker metrics dashboard" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaurabhRaj9292&bg_color=0a0f16&color=00e5a0&line=00e5a0&point=f0b429&area=0d2b24&area_color=00e5a0&title_color=e6edf3&hide_border=true&custom_title=%5B+system+activity+%5D+contribution+stream" alt="activity graph" width="100%" />
+<br /><br />
+
+<sub><code>// live feeds</code></sub>
 
 <br /><br />
 
