@@ -4,10 +4,10 @@
 
 <br />
 
+![Professional Hacker](https://img.shields.io/badge/PROFESSIONAL-HACKER-FF2D55?style=for-the-badge&logo=gnometerminal&logoColor=white)
+![Security Engineer](https://img.shields.io/badge/SECURITY-ENGINEER-7C3AED?style=for-the-badge)
 ![Gold Medalist](https://img.shields.io/badge/GOLD%20MEDALIST-5x-FFD700?style=for-the-badge)
 ![Defence Qualified](https://img.shields.io/badge/IAF%20%2B%20NAVY-QUALIFIED-00E5A0?style=for-the-badge)
-![Hackathon Winner](https://img.shields.io/badge/HACKATHON-WINNER-FF2D55?style=for-the-badge)
-![Security Researcher](https://img.shields.io/badge/SECURITY-RESEARCHER-7C3AED?style=for-the-badge)
 
 </div>
 
@@ -20,8 +20,8 @@
 | 🎓 | **CBSE Class 10 & 12 Topper** |
 | 🥇 | **BA English Honours** · 2× Gold Medalist & Memento Winner |
 | 🥇 | **BSc (Hons) Computer Science** · 3× Gold Medalist & Memento Winner |
+| 🕶️ | **Professional Hacker** · web, API & infrastructure security |
 | 🏆 | **Hackathon Winner** |
-| 🛡️ | **Security Researcher** · bug bounty & vulnerability research |
 | 🛩️ | **Indian Air Force & Indian Navy Entrance Test Qualifier** |
 
 </div>
@@ -30,11 +30,11 @@
 
 ```bash
 > whoami
-sourabh raj · security researcher · bug bounty hunter
-> cat interests.txt
-application security · web & api pentesting · automation · AI tools
-> echo $CURRENTLY
-hunting bugs, building things and running a Hindi GK channel
+sourabh raj · professional hacker · security engineer
+> cat focus.txt
+web & api security · bug bounty · automation · AI tools
+> echo $STATUS
+hunting bugs, breaking things safely.
 ```
 
 ## 📈 github metrics
@@ -69,12 +69,11 @@ hunting bugs, building things and running a Hindi GK channel
 
 </div>
 
-## 🔗 connect
+## 📡 contact
 
 <div align="center">
 
-[![YouTube](https://img.shields.io/badge/YouTube-GK%20Chikoo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@gkchikoo)
-[![Email](https://img.shields.io/badge/Email-chikooj457%40gmail.com-30363D?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:chikooj457@gmail.com)
+[![Email](https://img.shields.io/badge/Email-rajsaurabhgiri%40gmail.com-30363D?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:rajsaurabhgiri@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=SaurabhRaj9292&color=00E5A0&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/SaurabhRaj9292)
 
 </div>
