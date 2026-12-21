@@ -5,7 +5,7 @@
 <br />
 
 ![Professional Hacker](https://img.shields.io/badge/PROFESSIONAL-HACKER-FF2D55?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![Security Engineer](https://img.shields.io/badge/SECURITY-ENGINEER-7C3AED?style=for-the-badge)
+![Legendary Coder](https://img.shields.io/badge/SECURITY-ENGINEER-7C3AED?style=for-the-badge)
 ![Gold Medalist](https://img.shields.io/badge/GOLD%20MEDALIST-5x-FFD700?style=for-the-badge)
 ![Defence Qualified](https://img.shields.io/badge/IAF%20%2B%20NAVY-QUALIFIED-00E5A0?style=for-the-badge)
 
@@ -30,7 +30,7 @@
 
 ```bash
 > whoami
-sourabh raj · professional hacker · security engineer
+sourabh raj giri · professional hacker · Legendary Coder
 > cat focus.txt
 web & api security · bug bounty · automation · AI tools
 > echo $STATUS
