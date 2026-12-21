@@ -1,20 +1,18 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&random=false&width=600&lines=whoami;systems+%26+cryptography+engineer;elliptic+curves+%C2%B7+consensus+%C2%B7+low-level+C" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&random=false&width=600&lines=systems+%26+security+engineer;low-level+code+%C2%B7+C+%C2%B7+Python+%C2%B7+Linux;break+it+%3E+understand+it+%3E+build+it+better" alt="Typing SVG" />
 
 </div>
 
 ```bash
 $ whoami
-> saurabh — crypto systems engineer
+> saurabh — systems & security engineer
 $ cat /etc/focus
-> [####################] 100%  elliptic curves · finite fields · constant-time code
-$ ./explore --target=--curves
-> secp256k1    [active]
-> P-521        [active]
-> decaf448     [exploring]
+> [####################] 100%  low-level systems · security research · automation
+$ ls ~/skills
+> c/  python/  linux-internals/  reverse-engineering/  crypto-primitives/
 $ uptime
-> 24/7 in the terminal · hunting consensus bugs on shrincs.review
+> always in the terminal
 ```
 
 <div align="center">
@@ -31,19 +29,19 @@ $ uptime
 ## 🧠 what I do
 
 ```c
-/* current research interests */
+/* how I spend my time */
 enum interests {
-    ELLIPTIC_CURVE_IMPL,      /* group ops, wNAF, precomputation      */
-    FIELD_ARITHMETIC,         /* 21x25 / 9x58 limbs, SafeGCD inverses */
-    CONSTANT_TIME_SECURITY,   /* branchless reductions, CT beacons    */
-    CONSENSUS_VERIFICATION,   /* differential checks vs Bitcoin Core  */
+    SYSTEMS_PROGRAMMING,      /* memory, pointers, performance          */
+    SECURITY_RESEARCH,        /* attack surfaces, exploits, hardening   */
+    LOW_LEVEL_IMPLEMENTATION, /* field arithmetic, bounds, constant-time*/
+    AUTOMATION,               /* scripts, pipelines, agents             */
 };
 ```
 
-- 🔐 deep-diving **secp521r1 / P-521** implementations — scalar reduction, GE/GEJ bounds, packed66 encodings
-- ⚡ verifying consensus-critical crypto **commit-pinned and clean-room** — every claim reproducible
-- 🏁 active competitor on cryptographic verification bounties — **T2 tier, 46+ points, 28 accepted outputs**
-- 🧩 if it has limbs, carries, or modular wraps — I've probably audited its bounds
+- 🔧 comfortable in **C and Python**, living inside Linux internals and git archaeology
+- 🕵️ reading code like an attacker — **commit-pinned, reproducible verification**, no hand-waving
+- 🏁 competitive on code-verification bounties — top-tier reviewer with 28 accepted outputs
+- 🧩 if it has limbs, carries, or edge cases — I've probably audited its bounds
 
 ## 📊 github stats
 
