@@ -1,6 +1,13 @@
 <div align="center">
 
-<img src="assets/neofetch.png" width="820" alt="saurabh neofetch" />
+<img src="hero.png" width="100%" alt="Saurabh Raj · SaurabhRaj9292" />
+
+<br />
+
+![Gold Medalist](https://img.shields.io/badge/GOLD%20MEDALIST-5x-FFD700?style=for-the-badge)
+![Defence Qualified](https://img.shields.io/badge/IAF%20%2B%20NAVY-QUALIFIED-00E5A0?style=for-the-badge)
+![Hackathon Winner](https://img.shields.io/badge/HACKATHON-WINNER-FF2D55?style=for-the-badge)
+![Security Researcher](https://img.shields.io/badge/SECURITY-RESEARCHER-7C3AED?style=for-the-badge)
 
 </div>
 
@@ -8,31 +15,27 @@
 
 <div align="center">
 
-`🎓 CBSE Class 10 & 12 — Topper`
-
-`🥇 BA English Honours — 2× Gold Medalist · Memento Winner`
-
-`🥇 BSc (Hons) Computer Science — 3× Gold Medalist · Memento Winner`
-
-`👑 LEGENDARY HACKER`
-
-`🏆 HACKATHON WINNER`
-
-`🕶️ PROFESSIONAL HACKER`
-
-`🛩️ Indian Air Force Entrance Test — QUALIFIED`
-
-`⚓ Indian Navy Entrance Test — QUALIFIED`
+| | |
+| :---: | :--- |
+| 🎓 | **CBSE Class 10 & 12 Topper** |
+| 🥇 | **BA English Honours** · 2× Gold Medalist & Memento Winner |
+| 🥇 | **BSc (Hons) Computer Science** · 3× Gold Medalist & Memento Winner |
+| 🏆 | **Hackathon Winner** |
+| 🛡️ | **Security Researcher** · bug bounty & vulnerability research |
+| 🛩️ | **Indian Air Force & Indian Navy Entrance Test Qualifier** |
 
 </div>
 
-<div align="center">
+## 🧭 about
 
-![medals](https://img.shields.io/badge/GOLD%20MEDALS-5%20%C3%97%20%F0%9F%A5%87-FFD700?style=for-the-badge)
-![defence](https://img.shields.io/badge/IAF%20%2B%20NAVY-QUALIFIED-00FF9C?style=for-the-badge)
-![hack](https://img.shields.io/badge/HACKER-LEGENDARY%20%2F%20PRO-FF2D55?style=for-the-badge)
-
-</div>
+```bash
+> whoami
+sourabh raj · security researcher · bug bounty hunter
+> cat interests.txt
+application security · web & api pentesting · automation · AI tools
+> echo $CURRENTLY
+hunting bugs, building things and running a Hindi GK channel
+```
 
 ## 📈 github metrics
 
@@ -46,26 +49,12 @@
 
 </div>
 
-## 🏅 trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SaurabhRaj9292&theme=radix&no-frame=true&row=1&column=7" alt="trophies" width="100%" />
-
-</div>
-
 ## 📊 github stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SaurabhRaj9292&show_icons=true&theme=radix&hide_border=true&bg_color=0D1117" alt="stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaurabhRaj9292&layout=compact&theme=radix&hide_border=true&bg_color=0D1117" alt="langs" height="165" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolitiontime.com?user=SaurabhRaj9292&theme=radix&hide_border=true&background=0D1117" alt="streak" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=SaurabhRaj9292&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5A0&icon_color=F0B429&text_color=C9D1D9&ring_color=00E5A0&include_all_commits=true&count_private=true" alt="stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaurabhRaj9292&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5A0&text_color=C9D1D9&langs_count=8" alt="langs" height="170" />
 
 </div>
 
@@ -75,13 +64,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaurabhRaj9292/SaurabhRaj9292/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/SaurabhRaj9292/SaurabhRaj9292/output/github-snake.svg" alt="snake" />
+  <img src="https://raw.githubusercontent.com/SaurabhRaj9292/SaurabhRaj9292/output/github-snake.svg" alt="contribution snake" />
 </picture>
 
 </div>
 
+## 🔗 connect
+
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=SaurabhRaj9292&color=00FF9C&style=flat-square&label=profile+views" alt="views" />
+[![YouTube](https://img.shields.io/badge/YouTube-GK%20Chikoo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@gkchikoo)
+[![Email](https://img.shields.io/badge/Email-chikooj457%40gmail.com-30363D?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:chikooj457@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=SaurabhRaj9292&color=00E5A0&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/SaurabhRaj9292)
 
 </div>
