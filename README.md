@@ -5,6 +5,18 @@
 
 </div>
 
+## 📈 github metrics
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaurabhRaj9292&theme=github_dark" alt="profile details" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaurabhRaj9292&theme=github_dark" alt="repos per language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaurabhRaj9292&theme=github_dark" alt="most commit language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaurabhRaj9292&theme=github_dark&utcOffset=5.5" alt="productive time" width="32%" />
+
+</div>
+
 ```bash
 $ whoami
 > saurabh — systems & security engineer
@@ -69,6 +81,14 @@ enum interests {
 - 🕵️ reading code like an attacker — **commit-pinned, reproducible verification**, no hand-waving
 - 🏁 competitive on code-verification bounties — top-tier reviewer with 28 accepted outputs
 - 🧩 if it has limbs, carries, or edge cases — I've probably audited its bounds
+
+## 🏅 trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SaurabhRaj9292&theme=radix&no-frame=true&row=1&column=7" alt="trophies" width="100%" />
+
+</div>
 
 ## 📊 github stats
 
