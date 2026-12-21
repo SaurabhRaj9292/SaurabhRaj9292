@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&random=false&width=600&lines=systems+%26+security+engineer;low-level+code+%C2%B7+C+%C2%B7+Python+%C2%B7+Linux;break+it+%3E+understand+it+%3E+build+it+better" alt="Typing SVG" />
+| <img src="assets/profile-card.svg" width="400" alt="profile card" /> | ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&random=false&width=480&lines=systems+%26+security+engineer;low-level+code+%C2%B7+C+%C2%B7+Python+%C2%B7+Linux;break+it+%3E+understand+it+%3E+build+it+better) |
+|:---:|:---:|
 
 </div>
 
@@ -25,6 +26,32 @@ $ uptime
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 </div>
+
+## 🏆 achievements
+
+<div align="center">
+
+`🎓 CBSE Class 10 & 12 — Topper`
+
+`🥇 BA English Honours — 2× Gold Medalist · Memento Winner`
+
+`🥇 BSc (Hons) Computer Science — 3× Gold Medalist · Memento Winner`
+
+`👑 LEGENDARY HACKER`
+
+`🏆 HACKATHON WINNER`
+
+`🕶️ PROFESSIONAL HACKER`
+
+`🛩️ Indian Air Force Entrance Test — QUALIFIED`
+
+`⚓ Indian Navy Entrance Test — QUALIFIED`
+
+</div>
+
+![medals](https://img.shields.io/badge/GOLD%20MEDALS-5%20%C3%97%20%F0%9F%A5%87-FFD700?style=for-the-badge)
+![defence](https://img.shields.io/badge/IAF%20%2B%20NAVY-QUALIFIED-00FF9C?style=for-the-badge)
+![hack](https://img.shields.io/badge/HACKER-LEGENDARY%20%2F%20PRO-FF2D55?style=for-the-badge)
 
 ## 🧠 what I do
 
