@@ -1,6 +1,6 @@
 <div align="center">
 
-| <img src="assets/profile-card.svg" width="400" alt="profile card" /> | ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&random=false&width=480&lines=systems+%26+security+engineer;low-level+code+%C2%B7+C+%C2%B7+Python+%C2%B7+Linux;break+it+%3E+understand+it+%3E+build+it+better) |
+| <img src="assets/profile-card.png" width="400" alt="profile card" /> | ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&random=false&width=480&lines=systems+%26+security+engineer;low-level+code+%C2%B7+C+%C2%B7+Python+%C2%B7+Linux;break+it+%3E+understand+it+%3E+build+it+better) |
 |:---:|:---:|
 
 </div>
